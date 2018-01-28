@@ -4,3 +4,14 @@ Welcome to the bilibili_asyncio_bs4 wiki!
 其中`async`方法抓取前1000个视频信息耗时`36.57s`  
 `async`在网络爬虫中对电脑利用率比较高，耗时短。  
 但要注意限制爬虫速度，否则会给服务器增加压力。  
+
+另一个`api`接口如：https://api.bilibili.com/x/web-interface/archive/stat?aid=18737169&jsonp=jsonp  
+``` python
+import requests
+
+post_param = {'aid':'18737169','jsonp':'jsonp'}
+jsData = requests.get("https://api.bilibili.com/x/web-interface/archive/stat", params=post_param).text
+print(jsData)
+```
+
+  
