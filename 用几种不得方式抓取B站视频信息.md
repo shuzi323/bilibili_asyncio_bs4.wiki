@@ -9,8 +9,9 @@ Welcome to the bilibili_asyncio_bs4 wiki!
 ``` python
 import requests
 
+headers = {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132'}
 post_param = {'aid':'18737169','jsonp':'jsonp'}
-jsData = requests.get("https://api.bilibili.com/x/web-interface/archive/stat", params=post_param).text
+jsData = requests.get("https://api.bilibili.com/x/web-interface/archive/stat", headers=headers, params=post_param).text
 print(jsData)
 ```
 
