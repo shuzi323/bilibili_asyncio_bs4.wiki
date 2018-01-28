@@ -7,6 +7,8 @@ Welcome to the bilibili_asyncio_bs4 wiki!
 
 另一个`api`接口如：https://api.bilibili.com/x/web-interface/archive/stat?aid=18737169&jsonp=jsonp  
 ``` python
+# -*- coding: utf-8 -*-
+
 import requests
 
 headers = {'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132'}
